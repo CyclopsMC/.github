@@ -15,7 +15,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-26.1.2-fabric</artifactId>
-      <version>1.31.5-1255</version>
+      <version>1.31.6-1256</version>
     </dependency>
 
     <dependency>
@@ -51,7 +51,7 @@
     <dependency>
       <groupId>org.cyclops.colossalchests</groupId>
       <artifactId>colossalchests-26.1.2-fabric</artifactId>
-      <version>1.9.1-302</version>
+      <version>1.9.1-625</version>
     </dependency>
     
     <dependency>
