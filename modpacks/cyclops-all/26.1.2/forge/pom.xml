@@ -15,55 +15,55 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-26.1.2-forge</artifactId>
-      <version>1.31.6-1256</version>
+      <version>1.31.6-1259</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.flopper</groupId>
       <artifactId>flopper-26.1.2-forge</artifactId>
-      <version>1.1.10-271</version>
+      <version>1.1.10-273</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.structuredcrafting</groupId>
       <artifactId>structuredcrafting-26.1.2-forge</artifactId>
-      <version>0.2.15-231</version>
+      <version>0.2.15-247</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.capabilityproxy</groupId>
       <artifactId>capabilityproxy-26.1.2-forge</artifactId>
-      <version>2.2.3-230</version>
+      <version>2.2.3-246</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.everlastingabilities</groupId>
       <artifactId>everlastingabilities-26.1.2-forge</artifactId>
-      <version>2.5.11-424</version>
+      <version>2.5.11-426</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.energeticsheep</groupId>
       <artifactId>energeticsheep-26.1.2-forge</artifactId>
-      <version>1.2.0-262</version>
+      <version>1.2.0-283</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.colossalchests</groupId>
       <artifactId>colossalchests-26.1.2-forge</artifactId>
-      <version>1.9.1-625</version>
+      <version>1.9.1-626</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.colossalchests2</groupId>
       <artifactId>colossalchests2-26.1.2-forge</artifactId>
-      <version>1.0.1-85</version>
+      <version>1.0.1-87</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.iconexporter</groupId>
       <artifactId>iconexporter-26.1.2-forge</artifactId>
-      <version>1.4.2-223</version>
+      <version>1.4.2-237</version>
     </dependency>
 
   </dependencies>
