@@ -100,7 +100,7 @@
     <dependency>
       <groupId>org.cyclops.integratedterminals</groupId>
       <artifactId>integratedterminals-1.21.1-neoforge</artifactId>
-      <version>1.11.3-1120</version>
+      <version>1.11.3-1137</version>
     </dependency>
     
     <dependency>

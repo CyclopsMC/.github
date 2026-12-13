@@ -87,13 +87,13 @@
     <dependency>
       <groupId>org.cyclops.integratedcrafting</groupId>
       <artifactId>integratedcrafting-26.1.2-neoforge</artifactId>
-      <version>1.8.2-899</version>
+      <version>1.8.2-912</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedterminals</groupId>
       <artifactId>integratedterminals-26.1.2-neoforge</artifactId>
-      <version>1.11.3-1125</version>
+      <version>1.11.3-1139</version>
     </dependency>
     
     <dependency>
