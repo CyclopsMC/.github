@@ -58,7 +58,7 @@
       "registryUrls": ["https://modmaven.dev/"]
     },
     {
-      "description": "Not active today, commented out in the 26.3 neoforge pom. refinedstorage-neoforge resolves only from creeperhost.",
+      "description": "Not active today, commented out in the 26.4 neoforge pom. refinedstorage-neoforge resolves only from creeperhost.",
       "matchManagers": ["maven"],
       "matchPackageNames": ["com.refinedmods.refinedstorage{/,}**"],
       "registryUrls": ["https://maven.creeperhost.net/"]
