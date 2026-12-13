@@ -22,7 +22,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-1.21.1-fabric</artifactId>
-      <version>1.30.2-1247</version>
+      <version>1.30.3-1285</version>
     </dependency>
 
     <dependency>
@@ -52,7 +52,7 @@
     <dependency>
       <groupId>org.cyclops.energeticsheep</groupId>
       <artifactId>energeticsheep-1.21.1-fabric</artifactId>
-      <version>1.1.18-259</version>
+      <version>1.1.19-292</version>
     </dependency>
     
     <dependency>

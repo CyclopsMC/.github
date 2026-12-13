@@ -15,37 +15,37 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-26.4-forge</artifactId>
-      <version>1.30.0-1280</version>
+      <version>1.30.0-1291</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.flopper</groupId>
       <artifactId>flopper-26.4-forge</artifactId>
-      <version>1.1.9-277</version>
+      <version>1.1.9-280</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.structuredcrafting</groupId>
       <artifactId>structuredcrafting-26.4-forge</artifactId>
-      <version>0.2.14-251</version>
+      <version>0.2.14-254</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.capabilityproxy</groupId>
       <artifactId>capabilityproxy-26.4-forge</artifactId>
-      <version>2.2.3-250</version>
+      <version>2.2.3-256</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.everlastingabilities</groupId>
       <artifactId>everlastingabilities-26.4-forge</artifactId>
-      <version>2.5.10-430</version>
+      <version>2.5.10-433</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.energeticsheep</groupId>
       <artifactId>energeticsheep-26.4-forge</artifactId>
-      <version>1.2.0-289</version>
+      <version>1.2.0-297</version>
     </dependency>
     
     <!-- No 26.4 build yet, latest is 26.3
@@ -58,13 +58,13 @@
     <dependency>
       <groupId>org.cyclops.colossalchests2</groupId>
       <artifactId>colossalchests2-26.4-forge</artifactId>
-      <version>1.0.0-91</version>
+      <version>1.0.0-94</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.iconexporter</groupId>
       <artifactId>iconexporter-26.4-forge</artifactId>
-      <version>1.4.2-241</version>
+      <version>1.4.2-247</version>
     </dependency>
 
   </dependencies>

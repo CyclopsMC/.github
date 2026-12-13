@@ -15,7 +15,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-26.1.2-fabric</artifactId>
-      <version>1.31.6-1259</version>
+      <version>1.31.7-1288</version>
     </dependency>
 
     <dependency>
@@ -33,7 +33,7 @@
     <dependency>
       <groupId>org.cyclops.capabilityproxy</groupId>
       <artifactId>capabilityproxy-26.1.2-fabric</artifactId>
-      <version>2.2.3-246</version>
+      <version>2.2.4-253</version>
     </dependency>
     
     <dependency>
@@ -45,7 +45,7 @@
     <dependency>
       <groupId>org.cyclops.energeticsheep</groupId>
       <artifactId>energeticsheep-26.1.2-fabric</artifactId>
-      <version>1.2.0-283</version>
+      <version>1.2.1-294</version>
     </dependency>
     
     <dependency>
@@ -63,7 +63,7 @@
     <dependency>
       <groupId>org.cyclops.iconexporter</groupId>
       <artifactId>iconexporter-26.1.2-fabric</artifactId>
-      <version>1.4.2-237</version>
+      <version>1.4.3-244</version>
     </dependency>
 
   </dependencies>

@@ -22,7 +22,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-1.21.1-neoforge</artifactId>
-      <version>1.30.2-1247</version>
+      <version>1.30.3-1285</version>
     </dependency>
 
     <dependency>
@@ -58,7 +58,7 @@
     <dependency>
       <groupId>org.cyclops.energeticsheep</groupId>
       <artifactId>energeticsheep-1.21.1-neoforge</artifactId>
-      <version>1.1.18-259</version>
+      <version>1.1.19-292</version>
     </dependency>
     
     <dependency>
@@ -82,7 +82,7 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-1.21.1-neoforge</artifactId>
-      <version>1.39.1-2463</version>
+      <version>1.39.2-2487</version>
     </dependency>
     
     <dependency>
@@ -100,7 +100,7 @@
     <dependency>
       <groupId>org.cyclops.integratedterminals</groupId>
       <artifactId>integratedterminals-1.21.1-neoforge</artifactId>
-      <version>1.11.3-1137</version>
+      <version>1.11.4-1153</version>
     </dependency>
     
     <dependency>
@@ -112,7 +112,7 @@
     <dependency>
       <groupId>org.cyclops.integratedrest</groupId>
       <artifactId>integratedrest-1.21.1-neoforge</artifactId>
-      <version>1.1.15-210</version>
+      <version>1.1.16-234</version>
     </dependency>
 
     <dependency>
