@@ -130,7 +130,7 @@
     <dependency>
       <groupId>org.cyclops.evilcraft</groupId>
       <artifactId>evilcraft-26.1.2-neoforge</artifactId>
-      <version>1.2.113-1242</version>
+      <version>1.2.113-1261</version>
     </dependency>
   </dependencies>
 </project>
