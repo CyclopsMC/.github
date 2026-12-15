@@ -58,7 +58,7 @@
     <dependency>
       <groupId>org.cyclops.colossalchests2</groupId>
       <artifactId>colossalchests2-26.4-forge</artifactId>
-      <version>1.0.0-94</version>
+      <version>1.0.0-105</version>
     </dependency>
     
     <dependency>

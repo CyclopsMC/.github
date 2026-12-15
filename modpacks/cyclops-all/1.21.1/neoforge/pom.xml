@@ -70,7 +70,7 @@
     <dependency>
       <groupId>org.cyclops.colossalchests2</groupId>
       <artifactId>colossalchests2-1.21.1-neoforge</artifactId>
-      <version>1.0.1-83</version>
+      <version>1.0.2-100</version>
     </dependency>
     
     <dependency>
@@ -88,7 +88,7 @@
     <dependency>
       <groupId>org.cyclops.integratedtunnels</groupId>
       <artifactId>integratedtunnels-1.21.1-neoforge</artifactId>
-      <version>1.13.1-829</version>
+      <version>1.13.1-861</version>
     </dependency>
     
     <dependency>

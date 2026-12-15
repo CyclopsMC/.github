@@ -63,7 +63,7 @@
     <dependency>
       <groupId>org.cyclops.colossalchests2</groupId>
       <artifactId>colossalchests2-26.1.2-neoforge</artifactId>
-      <version>1.0.1-87</version>
+      <version>1.0.2-103</version>
     </dependency>
     
     <dependency>
