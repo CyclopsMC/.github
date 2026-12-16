@@ -15,7 +15,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-26.4-neoforge</artifactId>
-      <version>1.30.0-1291</version>
+      <version>1.30.0-1302</version>
     </dependency>
 
     <dependency>
@@ -76,19 +76,19 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-26.4-neoforge</artifactId>
-      <version>1.33.4-2493</version>
+      <version>1.33.4-2515</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedtunnels</groupId>
       <artifactId>integratedtunnels-26.4-neoforge</artifactId>
-      <version>1.9.6-849</version>
+      <version>1.9.6-868</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedcrafting</groupId>
       <artifactId>integratedcrafting-26.4-neoforge</artifactId>
-      <version>1.4.7-918</version>
+      <version>1.4.7-936</version>
     </dependency>
     
     <dependency>

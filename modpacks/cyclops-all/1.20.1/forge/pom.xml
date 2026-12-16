@@ -84,7 +84,7 @@
     <dependency>
       <groupId>org.cyclops.integratedtunnels</groupId>
       <artifactId>integratedtunnels</artifactId>
-      <version>1.20.1-1.10.1-857</version>
+      <version>1.20.1-1.10.2-862</version>
     </dependency>
 
     <dependency>
