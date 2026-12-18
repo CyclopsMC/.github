@@ -8,116 +8,116 @@
 
   <groupId>org.cyclops.packs</groupId>
   <artifactId>cyclops-all-neoforge</artifactId>
-  <version>26.4</version>
+  <version>26.4.1</version>
   <packaging>pom</packaging>
 
   <dependencies>
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
-      <artifactId>cyclopscore-26.4-neoforge</artifactId>
-      <version>1.30.0-1302</version>
+      <artifactId>cyclopscore-26.4.1-neoforge</artifactId>
+      <version>1.30.0-1310</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.flopper</groupId>
-      <artifactId>flopper-26.4-neoforge</artifactId>
-      <version>1.1.9-280</version>
+      <artifactId>flopper-26.4.1-neoforge</artifactId>
+      <version>1.1.9-283</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.structuredcrafting</groupId>
-      <artifactId>structuredcrafting-26.4-neoforge</artifactId>
-      <version>0.2.14-254</version>
+      <artifactId>structuredcrafting-26.4.1-neoforge</artifactId>
+      <version>0.2.14-257</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.commoncapabilities</groupId>
-      <artifactId>commoncapabilities-26.4-neoforge</artifactId>
-      <version>2.11.8-410</version>
+      <artifactId>commoncapabilities-26.4.1-neoforge</artifactId>
+      <version>2.11.8-421</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.capabilityproxy</groupId>
-      <artifactId>capabilityproxy-26.4-neoforge</artifactId>
-      <version>2.2.3-256</version>
+      <artifactId>capabilityproxy-26.4.1-neoforge</artifactId>
+      <version>2.2.3-263</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.everlastingabilities</groupId>
-      <artifactId>everlastingabilities-26.4-neoforge</artifactId>
-      <version>2.5.10-433</version>
+      <artifactId>everlastingabilities-26.4.1-neoforge</artifactId>
+      <version>2.5.10-436</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.energeticsheep</groupId>
-      <artifactId>energeticsheep-26.4-neoforge</artifactId>
-      <version>1.2.0-297</version>
+      <artifactId>energeticsheep-26.4.1-neoforge</artifactId>
+      <version>1.2.0-300</version>
     </dependency>
     
     <!-- No 26.4 build yet, latest is 26.3
     <dependency>
       <groupId>org.cyclops.colossalchests</groupId>
-      <artifactId>colossalchests-26.4-neoforge</artifactId>
+      <artifactId>colossalchests-26.4.1-neoforge</artifactId>
       <version>1.8.16-627</version>
     </dependency>-->
     
     <dependency>
       <groupId>org.cyclops.colossalchests2</groupId>
-      <artifactId>colossalchests2-26.4-neoforge</artifactId>
-      <version>1.0.0-105</version>
+      <artifactId>colossalchests2-26.4.1-neoforge</artifactId>
+      <version>1.0.0-111</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.iconexporter</groupId>
-      <artifactId>iconexporter-26.4-neoforge</artifactId>
-      <version>1.4.2-247</version>
+      <artifactId>iconexporter-26.4.1-neoforge</artifactId>
+      <version>1.4.2-250</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
-      <artifactId>integrateddynamics-26.4-neoforge</artifactId>
-      <version>1.33.4-2515</version>
+      <artifactId>integrateddynamics-26.4.1-neoforge</artifactId>
+      <version>1.33.4-2547</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedtunnels</groupId>
-      <artifactId>integratedtunnels-26.4-neoforge</artifactId>
-      <version>1.9.6-868</version>
+      <artifactId>integratedtunnels-26.4.1-neoforge</artifactId>
+      <version>1.9.6-884</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedcrafting</groupId>
-      <artifactId>integratedcrafting-26.4-neoforge</artifactId>
-      <version>1.4.7-936</version>
+      <artifactId>integratedcrafting-26.4.1-neoforge</artifactId>
+      <version>1.4.7-949</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedterminals</groupId>
-      <artifactId>integratedterminals-26.4-neoforge</artifactId>
-      <version>1.7.0-1158</version>
+      <artifactId>integratedterminals-26.4.1-neoforge</artifactId>
+      <version>1.7.0-1167</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedscripting</groupId>
-      <artifactId>integratedscripting-26.4-neoforge</artifactId>
-      <version>1.0.22-754</version>
+      <artifactId>integratedscripting-26.4.1-neoforge</artifactId>
+      <version>1.0.22-757</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedrest</groupId>
-      <artifactId>integratedrest-26.4-neoforge</artifactId>
-      <version>1.1.15-237</version>
+      <artifactId>integratedrest-26.4.1-neoforge</artifactId>
+      <version>1.1.15-240</version>
     </dependency>
 
     <dependency>
       <groupId>org.cyclops.integratednbt</groupId>
-      <artifactId>integratednbt-26.4-neoforge</artifactId>
-      <version>1.6.1-103</version>
+      <artifactId>integratednbt-26.4.1-neoforge</artifactId>
+      <version>1.6.1-106</version>
     </dependency>
 
     <!--><dependency>
       <groupId>org.cyclops.integratedmekanism</groupId>
-      <artifactId>integratedmekanism-26.4-neoforge</artifactId>
+      <artifactId>integratedmekanism-26.4.1-neoforge</artifactId>
       <version>1.0.3-89</version>
     </dependency>
     
@@ -130,8 +130,8 @@
     
     <dependency>
       <groupId>org.cyclops.evilcraft</groupId>
-      <artifactId>evilcraft-26.4-neoforge</artifactId>
-      <version>1.2.98-1275</version>
+      <artifactId>evilcraft-26.4.1-neoforge</artifactId>
+      <version>1.2.98-1281</version>
     </dependency>
 
     <!--<dependency>
