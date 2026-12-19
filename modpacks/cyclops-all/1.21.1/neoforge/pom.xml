@@ -82,7 +82,7 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-1.21.1-neoforge</artifactId>
-      <version>1.39.3-2541</version>
+      <version>1.39.3-2552</version>
     </dependency>
     
     <dependency>
