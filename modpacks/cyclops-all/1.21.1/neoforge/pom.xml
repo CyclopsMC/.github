@@ -82,7 +82,7 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-1.21.1-neoforge</artifactId>
-      <version>1.40.1-2568</version>
+      <version>1.40.2-2608</version>
     </dependency>
     
     <dependency>
@@ -100,7 +100,7 @@
     <dependency>
       <groupId>org.cyclops.integratedterminals</groupId>
       <artifactId>integratedterminals-1.21.1-neoforge</artifactId>
-      <version>1.11.4-1170</version>
+      <version>1.11.5-1172</version>
     </dependency>
     
     <dependency>
@@ -124,7 +124,7 @@
     <dependency>
       <groupId>org.cyclops.integratedmekanism</groupId>
       <artifactId>integratedmekanism-1.21.1-neoforge</artifactId>
-      <version>1.2.0-200</version>
+      <version>1.3.0-204</version>
     </dependency>
     
     <dependency>
