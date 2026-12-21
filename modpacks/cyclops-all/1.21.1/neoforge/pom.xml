@@ -122,6 +122,12 @@
     </dependency>
 
     <dependency>
+      <groupId>org.cyclops.integratedstorage</groupId>
+      <artifactId>integratedstorage-1.21.1-neoforge</artifactId>
+      <version>1.0.0-307</version>
+    </dependency>
+
+    <dependency>
       <groupId>org.cyclops.integratedmekanism</groupId>
       <artifactId>integratedmekanism-1.21.1-neoforge</artifactId>
       <version>1.2.0-200</version>

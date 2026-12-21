@@ -32,6 +32,7 @@ const MOD_INFO = {
   integratedrest:    { slug: 'integrated-rest',      name: 'IntegratedREST',      github: 'IntegratedREST',      modrinth: 'ovubcV3F' },
   integratedmekanism:{ slug: 'integrated-mekanism',  name: 'IntegratedMekanism',  github: 'IntegratedMekanism',  modrinth: 'NknNmkiU' },
   integratednbt:     { slug: 'integrated-nbt',       name: 'IntegratedNBT',       github: 'IntegratedNBT',       modrinth: '2PVU5Uck' },
+  integratedstorage: { slug: 'integrated-storage',   name: 'IntegratedStorage',   github: 'IntegratedStorage',   modrinth: 'bXWGGWvM' },
   evilcraft:         { slug: 'evilcraft',            name: 'EvilCraft',           github: 'EvilCraft',           modrinth: '3ANq2btA' },
 };
 
@@ -41,7 +42,7 @@ const MOD_ORDER = [
   'capabilityproxy', 'everlastingabilities', 'energeticsheep', 'colossalchests', 'colossalchests2',
   'iconexporter', 'integrateddynamics', 'integratedtunnels', 'integratedcrafting',
   'integratedterminals', 'integratedscripting', 'integratedrest', 'integratedmekanism', 'integratednbt',
-  'evilcraft',
+  'integratedstorage', 'evilcraft',
 ];
 
 // MC versions in display order with their branch label

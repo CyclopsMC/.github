@@ -114,6 +114,12 @@
       <version>1.6.4-92</version>
     </dependency>
 
+    <dependency>
+      <groupId>org.cyclops.integratedstorage</groupId>
+      <artifactId>integratedstorage-26.1.2-neoforge</artifactId>
+      <version>1.0.0-310</version>
+    </dependency>
+
     <!--><dependency>
       <groupId>org.cyclops.integratedmekanism</groupId>
       <artifactId>integratedmekanism-26.1.2-neoforge</artifactId>
