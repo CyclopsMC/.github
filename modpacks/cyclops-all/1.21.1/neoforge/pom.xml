@@ -22,7 +22,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-1.21.1-neoforge</artifactId>
-      <version>1.30.4-1313</version>
+      <version>1.30.5-1315</version>
     </dependency>
 
     <dependency>
@@ -40,13 +40,13 @@
     <dependency>
       <groupId>org.cyclops.commoncapabilities</groupId>
       <artifactId>commoncapabilities-1.21.1-neoforge</artifactId>
-      <version>2.11.6-418</version>
+      <version>2.12.0-426</version>
     </dependency>
   
     <dependency>
       <groupId>org.cyclops.capabilityproxy</groupId>
       <artifactId>capabilityproxy-1.21.1-neoforge</artifactId>
-      <version>2.2.1-264</version>
+      <version>2.2.2-266</version>
     </dependency>
     
     <dependency>
@@ -70,7 +70,7 @@
     <dependency>
       <groupId>org.cyclops.colossalchests2</groupId>
       <artifactId>colossalchests2-1.21.1-neoforge</artifactId>
-      <version>1.0.2-108</version>
+      <version>1.0.3-113</version>
     </dependency>
     
     <dependency>
@@ -82,19 +82,19 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-1.21.1-neoforge</artifactId>
-      <version>1.39.3-2562</version>
+      <version>1.40.1-2568</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedtunnels</groupId>
       <artifactId>integratedtunnels-1.21.1-neoforge</artifactId>
-      <version>1.13.2-877</version>
+      <version>1.13.3-888</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedcrafting</groupId>
       <artifactId>integratedcrafting-1.21.1-neoforge</artifactId>
-      <version>1.8.3-946</version>
+      <version>1.8.4-950</version>
     </dependency>
     
     <dependency>
