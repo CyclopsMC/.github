@@ -33,7 +33,7 @@
     <dependency>
       <groupId>org.cyclops.commoncapabilities</groupId>
       <artifactId>commoncapabilities-26.4.1-neoforge</artifactId>
-      <version>2.11.8-438</version>
+      <version>2.11.8-442</version>
     </dependency>
 
     <dependency>
