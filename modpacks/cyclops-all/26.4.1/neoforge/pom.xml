@@ -76,7 +76,7 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-26.4.1-neoforge</artifactId>
-      <version>1.33.4-2611</version>
+      <version>1.33.4-2614</version>
     </dependency>
     
     <dependency>
@@ -94,13 +94,13 @@
     <dependency>
       <groupId>org.cyclops.integratedterminals</groupId>
       <artifactId>integratedterminals-26.4.1-neoforge</artifactId>
-      <version>1.7.0-1175</version>
+      <version>1.7.0-1178</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedscripting</groupId>
       <artifactId>integratedscripting-26.4.1-neoforge</artifactId>
-      <version>1.0.22-757</version>
+      <version>1.0.22-760</version>
     </dependency>
     
     <dependency>
@@ -137,7 +137,7 @@
     <dependency>
       <groupId>org.cyclops.evilcraft</groupId>
       <artifactId>evilcraft-26.4.1-neoforge</artifactId>
-      <version>1.2.98-1281</version>
+      <version>1.2.98-1284</version>
     </dependency>
 
     <!--<dependency>
