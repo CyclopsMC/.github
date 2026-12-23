@@ -75,7 +75,7 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-26.1.2-neoforge</artifactId>
-      <version>1.38.0-2610</version>
+      <version>1.38.0-2620</version>
     </dependency>
     
     <dependency>
@@ -136,7 +136,7 @@
     <dependency>
       <groupId>org.cyclops.evilcraft</groupId>
       <artifactId>evilcraft-26.1.2-neoforge</artifactId>
-      <version>1.2.114-1270</version>
+      <version>1.2.114-1289</version>
     </dependency>
   </dependencies>
 </project>
