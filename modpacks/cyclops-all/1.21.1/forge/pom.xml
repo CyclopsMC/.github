@@ -22,7 +22,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-1.21.1-forge</artifactId>
-      <version>1.30.5-1336</version>
+      <version>1.30.6-1337</version>
     </dependency>
 
     <dependency>
