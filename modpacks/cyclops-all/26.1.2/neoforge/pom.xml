@@ -33,7 +33,7 @@
     <dependency>
       <groupId>org.cyclops.commoncapabilities</groupId>
       <artifactId>commoncapabilities-26.1.2-neoforge</artifactId>
-      <version>2.12.1-444</version>
+      <version>2.12.2-461</version>
     </dependency>
 
     <dependency>
@@ -87,7 +87,7 @@
     <dependency>
       <groupId>org.cyclops.integratedcrafting</groupId>
       <artifactId>integratedcrafting-26.1.2-neoforge</artifactId>
-      <version>1.8.5-984</version>
+      <version>1.8.6-997</version>
     </dependency>
     
     <dependency>
