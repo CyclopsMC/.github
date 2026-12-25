@@ -87,7 +87,7 @@
     <dependency>
       <groupId>org.cyclops.integratedcrafting</groupId>
       <artifactId>integratedcrafting-26.1.2-neoforge</artifactId>
-      <version>1.8.6-1015</version>
+      <version>1.8.6-1021</version>
     </dependency>
     
     <dependency>
