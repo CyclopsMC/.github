@@ -52,10 +52,16 @@
       "registryUrls": ["https://maven.pkg.github.com/CyclopsMC/packages"]
     },
     {
-      "description": "Not active today, these dependencies are commented out in the poms. Kept so re-enabling them does not reintroduce a Central lookup.",
       "matchManagers": ["maven"],
       "matchPackageNames": ["mekanism{/,}**"],
       "registryUrls": ["https://modmaven.dev/"]
+    },
+    {
+      "description": "Mekanism versions start with <mc version>-",
+      "matchManagers": ["maven"],
+      "matchPackageNames": ["mekanism:Mekanism"],
+      "matchFileNames": ["modpacks/**/26.4*/**/pom.xml"],
+      "allowedVersions": "/^26\\.4(\\.\\d+)?-/"
     },
     {
       "description": "Not active today, commented out in the 26.4.1 neoforge pom. refinedstorage-neoforge resolves only from creeperhost.",

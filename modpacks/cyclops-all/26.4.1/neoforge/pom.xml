@@ -121,18 +121,18 @@
       <version>1.0.0-322</version>
     </dependency>
 
-    <!--><dependency>
+    <dependency>
       <groupId>org.cyclops.integratedmekanism</groupId>
       <artifactId>integratedmekanism-26.4.1-neoforge</artifactId>
-      <version>1.0.3-89</version>
+      <version>1.3.0-224</version>
     </dependency>
     
     <dependency>
       <groupId>mekanism</groupId>
       <artifactId>Mekanism</artifactId>
-      <version>1.21.1-10.7.17.83</version>
+      <version>26.4.1-10.8.0.89</version>
       <classifier>all</classifier>
-    </dependency>-->
+    </dependency>
     
     <dependency>
       <groupId>org.cyclops.evilcraft</groupId>
