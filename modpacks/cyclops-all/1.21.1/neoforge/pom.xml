@@ -82,19 +82,19 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-1.21.1-neoforge</artifactId>
-      <version>1.40.3-2652</version>
+      <version>1.40.3-2670</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedtunnels</groupId>
       <artifactId>integratedtunnels-1.21.1-neoforge</artifactId>
-      <version>1.13.3-928</version>
+      <version>1.13.3-933</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.integratedcrafting</groupId>
       <artifactId>integratedcrafting-1.21.1-neoforge</artifactId>
-      <version>1.8.5-1001</version>
+      <version>1.8.5-1026</version>
     </dependency>
     
     <dependency>
@@ -124,7 +124,7 @@
     <dependency>
       <groupId>org.cyclops.integratedstorage</groupId>
       <artifactId>integratedstorage-1.21.1-neoforge</artifactId>
-      <version>1.0.1-329</version>
+      <version>1.0.1-336</version>
     </dependency>
 
     <dependency>
