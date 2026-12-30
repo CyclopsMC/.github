@@ -15,7 +15,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-26.1.2-forge</artifactId>
-      <version>1.32.1-1411</version>
+      <version>1.32.1-1414</version>
     </dependency>
 
     <dependency>
@@ -39,13 +39,13 @@
     <dependency>
       <groupId>org.cyclops.everlastingabilities</groupId>
       <artifactId>everlastingabilities-26.1.2-forge</artifactId>
-      <version>2.5.11-426</version>
+      <version>2.5.11-439</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.energeticsheep</groupId>
       <artifactId>energeticsheep-26.1.2-forge</artifactId>
-      <version>1.2.1-294</version>
+      <version>1.2.1-303</version>
     </dependency>
     
     <dependency>
@@ -57,13 +57,13 @@
     <dependency>
       <groupId>org.cyclops.colossalchests2</groupId>
       <artifactId>colossalchests2-26.1.2-forge</artifactId>
-      <version>1.0.3-115</version>
+      <version>1.0.3-119</version>
     </dependency>
     
     <dependency>
       <groupId>org.cyclops.iconexporter</groupId>
       <artifactId>iconexporter-26.1.2-forge</artifactId>
-      <version>1.4.3-244</version>
+      <version>1.4.3-253</version>
     </dependency>
 
   </dependencies>
