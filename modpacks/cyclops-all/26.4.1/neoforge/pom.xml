@@ -15,7 +15,7 @@
     <dependency>
       <groupId>org.cyclops.cyclopscore</groupId>
       <artifactId>cyclopscore-26.4.1-neoforge</artifactId>
-      <version>1.30.0-1413</version>
+      <version>1.30.0-1422</version>
     </dependency>
 
     <dependency>
@@ -124,7 +124,7 @@
     <dependency>
       <groupId>org.cyclops.integratedmekanism</groupId>
       <artifactId>integratedmekanism-26.4.1-neoforge</artifactId>
-      <version>1.3.0-228</version>
+      <version>1.3.0-234</version>
     </dependency>
     
     <dependency>
