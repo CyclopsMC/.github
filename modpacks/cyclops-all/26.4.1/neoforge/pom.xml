@@ -130,7 +130,7 @@
     <dependency>
       <groupId>mekanism</groupId>
       <artifactId>Mekanism</artifactId>
-      <version>26.4.1-10.8.0.89</version>
+      <version>26.4.1-10.8.1.90</version>
       <classifier>all</classifier>
     </dependency>
     
