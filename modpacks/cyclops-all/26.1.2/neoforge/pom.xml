@@ -75,7 +75,7 @@
     <dependency>
       <groupId>org.cyclops.integrateddynamics</groupId>
       <artifactId>integrateddynamics-26.1.2-neoforge</artifactId>
-      <version>1.38.3-2761</version>
+      <version>1.38.3-2764</version>
     </dependency>
     
     <dependency>
